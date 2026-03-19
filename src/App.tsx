@@ -1,6 +1,9 @@
 import React from 'react';
 import logo from './logo.svg';
 import './App.css';
+import TodoList from './Todolist';
+import MapTest from './MapTest';
+import Clock from './Timer';
 
 { /* 
     작성자 : hwan
@@ -12,13 +15,9 @@ function App() {
   let name = "리액트";
   
   return (
-    <div className="container">
-        <h1 className='test'>안녕하세요, 
-        {
-          name === '리액트' ? ('yes'):('no')
-        }</h1>
-      <p >반갑습니다.</p>
-      
+    <div className='container'>
+        <TodoList></TodoList>
+        <Clock></Clock>
     </div>
   );
 
