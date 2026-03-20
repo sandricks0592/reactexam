@@ -4,6 +4,8 @@ import './App.css';
 import TodoList from './Todolist';
 import MapTest from './MapTest';
 import Clock from './Timer';
+import MyWeather from './MyWeather';
+
 
 { /* 
     작성자 : hwan
@@ -17,7 +19,8 @@ function App() {
   return (
     <div className='container'>
         <TodoList></TodoList>
-        <Clock></Clock>
+        {/* <Clock></Clock> */}
+        <MyWeather weather='맑음'>일기예보</MyWeather>
     </div>
   );
 
